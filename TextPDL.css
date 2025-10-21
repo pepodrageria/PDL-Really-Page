@@ -1,0 +1,141 @@
+* {
+	font-family: "sen", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: algo;
+	font-style: normal;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+.PriT {
+	font-size: 75px;
+	position: absolute;
+	left: 1%;
+	top: 30%;
+}
+
+.SecT {
+	font-size: 75px;
+	position: absolute;
+	left: 17%;
+	top: 45%;
+}
+
+.Pedrin {
+	color: gray;
+	text-decoration: none;
+	position: absolute;
+	left: 3%;
+	top: .7%;
+}
+
+.Fecha {
+	position: absolute;
+	left: 90%;
+	top: .7%;
+}
+
+.anuncio {
+	position: absolute;
+	top: 3.5%;
+	left: 0.5%;
+	background-color: white;
+	height: 25%;
+	width: 99%;
+	border: 2px solid black;
+	overflow: hidden;
+}
+
+.ImgFlor {
+	position: absolute;
+	left: 79%;
+}
+
+.flor {
+	position: absolute;
+	left: 60%;
+	top: 5%;
+	height: 150px;
+	width: 150px;
+}
+
+div > h2 {
+  position: absolute;
+  top: -17%;
+  z-index: 1;
+  font-family: "Playfair Display", serif;
+  font-size: 10em;
+  font-style: normal;
+}
+
+div > h2:active {
+  position: absolute;
+  top: -6%;
+  z-index: 1;
+  font-family: "Playfair Display", serif;
+  font-size: 10em;
+  font-style: normal;
+  color: violet;
+}
+
+.copete {
+	position: absolute;
+	top: 65%;
+	left: 2%;
+	font-size: 28px;
+}
+
+.Cuerpo {
+	position: absolute;
+	top: 90%;
+	left: 1%;
+	font-size: 20px;
+}
+
+.e {
+	font-size: 50px;
+}
+
+.Voz {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.Cuerpo2 {
+	font-size: 27px;
+}
+
+.footer {
+	background-color: white;
+	width: 1320px;
+	height: 50px;
+	border-radius: 10px;
+	position: absolute;
+	left: 1%;
+	top: 168%;
+	box-shadow: 0 -1px 5px;
+	margin-bottom: 1000px;
+}
+
+.footer2 {
+	background-color: white;
+	width: 1320px;
+	height: 50px;
+	border-radius: 10px;
+	position: absolute;
+	left: 1%;
+	top: 175%;
+	box-shadow: 0 -4px 10px;
+	margin-bottom: 1000px;
+	opacity: 0;
+}
+
+.foot-text {
+	font-size: 35px;
+	position: absolute;
+	left: 22%;
+	top: 169%;
+}
